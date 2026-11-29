@@ -11,7 +11,9 @@ Static website designed for GitHub + Vercel. No build step required.
 ## Student-editable content
 - `updates.js`: news cards, competition schedule, and photo galleries
 - `photos/`: upload images and keep the filenames referenced by the page/content file
-- `photos/logo.png`: replace with the team's logo (same filename)
+- `photos/logo.png`: add/replace the team logo (same filename)
+- Homepage: includes a visible “What’s new in V2.0” section
+- Footer: shows the `WEBSITE V2.0` badge on every page
 
 ## Deploy
 Vercel project settings: Framework preset `Other`, Root Directory `.`, Build Command blank, Output Directory `.`. Connect the GitHub repository; pushes to `main` automatically deploy.
