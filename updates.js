@@ -7,9 +7,10 @@ const TEAM_NEWS = [
   { date: "November 2026", title: "Robot build progress", text: "Our team is working on the mecanum drivebase and developing our transfer and launcher mechanisms.", image: "photos/robot-build.jpg" }
 ];
 const COMPETITIONS = [
-  { date: "November 21, 2026", name: "League Meet", location: "Add venue", result: "Update result after event" },
-  { date: "December 12, 2026", name: "League Meet", location: "Add venue", result: "Upcoming" },
-  { date: "January 23, 2027", name: "League Meet", location: "Add venue", result: "Upcoming" }
+  { date: "November 21, 2026", name: "League Meet", location: "Lafayette High School", result: "Update result after event" },
+  { date: "December 12, 2026", name: "League Meet", location: "Eureka", result: "Upcoming" },
+  { date: "January 23, 2027", name: "Ignite", location: "Rolla", result: "Upcoming" },
+  { date: "February 15, 2027", name: "STL Mid League Tournament", location: "Add Venue", result: "Upcoming" }
 ];
 const GALLERY_HOME = ["photos/team.jpg", "photos/robot-build.jpg", "photos/competition.jpg"];
 const GALLERY_TEAM = ["photos/team.jpg", "photos/team-activity.jpg", "photos/outreach.jpg"];
